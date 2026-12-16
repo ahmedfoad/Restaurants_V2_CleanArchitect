@@ -1,1 +1,3 @@
-﻿https://github.com/jakubkozera/Restaurants/commits/master/?after=7674fe7383ccf461a9e0b23738244f9c02ade592+69
+﻿https://github.com/jakubkozera/Restaurants/commits/master?after=1b2526df37af72b1d9d695c462f8a4efa6cbc2b2+69
+
+https://github.com/jakubkozera/Restaurants/commits/master
