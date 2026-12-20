@@ -2,5 +2,5 @@
   <Project Path="Restaurants.API/Restaurants.API.csproj" Id="7197d826-e3ce-4bf9-b5ba-5d03448e14b9" />
   <Project Path="Restaurants.Application/Restaurants.Application.csproj" Id="d5023c11-58be-4c6f-95af-81ca7d820018" />
   <Project Path="Restaurants.Domain/Restaurants.Domain.csproj" Id="edeed409-483c-44af-bec0-0a6cabf457cc" />
-  <Project Path="Restaurants.Infrastucture/Restaurants.Infrastucture.csproj" Id="a6c799fe-5d13-4b32-928f-a5c5c3cd11db" />
+  <Project Path="Restaurants.Infrastucture/Restaurants.Infrastructure.csproj" Id="a6c799fe-5d13-4b32-928f-a5c5c3cd11db" />
 </Solution>

@@ -1,4 +1,7 @@
-﻿namespace Restaurants.Application.Dishes.Dtos;
+﻿
+using Restaurants.Domain.Entities;
+
+namespace Restaurants.Application.Dishes.Dtos;
 
 public class DishDto
 {
@@ -8,7 +11,4 @@ public class DishDto
     public decimal Price { get; set; }
 
     public int? KiloCalories { get; set; }
-
-
-
 }
