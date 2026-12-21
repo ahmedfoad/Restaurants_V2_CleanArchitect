@@ -1,0 +1,14 @@
+﻿https://github.com/jakubkozera/Restaurants/commits/master?after=1b2526df37af72b1d9d695c462f8a4efa6cbc2b2+69
+
+https://github.com/jakubkozera/Restaurants/commits/master
+
+//"RestaurantsDb": "Server=localhost,1433;Database=RestaurantsDb;User Id=sa;Password=NewStrongP@ssw0rd!;Encrypt=False;TrustServerCertificate=True"
+
+Generate secret key for JWT token generation:
+Windows PowerShell 5.1:
+$utf8Text = "Restaurants-Super-Secret-Phrase-Change-Me"
+$b64 = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($utf8Text))
+
+
+
+dotnet ef migrations script --project src\Restaurants.Infrastructure --startup-project src\Restaurants.API --verbose

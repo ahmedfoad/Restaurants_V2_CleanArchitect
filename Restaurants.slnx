@@ -1,6 +1,13 @@
 <Solution>
-  <Project Path="Restaurants.API/Restaurants.API.csproj" Id="7197d826-e3ce-4bf9-b5ba-5d03448e14b9" />
-  <Project Path="Restaurants.Application/Restaurants.Application.csproj" Id="d5023c11-58be-4c6f-95af-81ca7d820018" />
-  <Project Path="Restaurants.Domain/Restaurants.Domain.csproj" Id="edeed409-483c-44af-bec0-0a6cabf457cc" />
-  <Project Path="Restaurants.Infrastucture/Restaurants.Infrastructure.csproj" Id="a6c799fe-5d13-4b32-928f-a5c5c3cd11db" />
+  <Folder Name="/src/">
+    <Project Path="src/Restaurants.API/Restaurants.API.csproj" />
+    <Project Path="src/Restaurants.Application/Restaurants.Application.csproj" />
+    <Project Path="src/Restaurants.Domain/Restaurants.Domain.csproj" />
+    <Project Path="src/Restaurants.Infrastructure/Restaurants.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Restaurants.API.Tests/Restaurants.API.Tests.csproj" />
+    <Project Path="tests/Restaurants.Application.Tests/Restaurants.Application.Tests.csproj" />
+    <Project Path="tests/Restaurants.Infrastructure.Tests/Restaurants.Infrastructure.Tests.csproj" />
+  </Folder>
 </Solution>
