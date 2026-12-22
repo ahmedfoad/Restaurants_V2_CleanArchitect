@@ -43,5 +43,5 @@ jobs:
         id: deploy-to-webapp
         uses: azure/webapps-deploy@v3
         with:
-          app-name: 'restaurants-api-dev'
+          app-name: 'asp-restaurants-apis-dev'
           publish-profile: ${{ secrets.PUBLISH_PROFILE_DEV }}
