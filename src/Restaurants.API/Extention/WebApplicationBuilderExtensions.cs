@@ -1,6 +1,5 @@
 ﻿using Microsoft.ApplicationInsights.Extensibility;
 using Microsoft.OpenApi;
-using Restaurants.API.Filters;
 using Restaurants.API.Middlewares;
 using Restaurants.Application.Extentions;
 using Restaurants.Domain.Entities;
@@ -15,10 +14,7 @@ public static class WebApplicationBuilderExtensions
     public static void AddPresentation(this WebApplicationBuilder builder)
     {
         builder.Services.AddAuthentication();
-        builder.Services.AddControllers(options =>
-        {
-            options.Filters.Add<FluentValidationFilter>();
-        });
+        builder.Services.AddControllers();
         builder.Services.AddSwaggerGen(c =>
         {
             c.AddSecurityDefinition("bearer", new OpenApiSecurityScheme
