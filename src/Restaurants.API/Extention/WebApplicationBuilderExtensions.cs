@@ -1,4 +1,5 @@
-﻿using Microsoft.OpenApi;
+﻿using Microsoft.ApplicationInsights.Extensibility;
+using Microsoft.OpenApi;
 using Restaurants.API.Filters;
 using Restaurants.API.Middlewares;
 using Restaurants.Application.Extentions;
@@ -40,9 +41,17 @@ public static class WebApplicationBuilderExtensions
 
         builder.Services.AddScoped<ErrorHandlingMiddleware>();
         builder.Services.AddScoped<RequestTimeLoggingMiddleware>();
+        builder.Services.AddApplicationInsightsTelemetry(options =>
+        {
+            options.ConnectionString = builder.Configuration["ApplicationInsights:ConnectionString"];
+        });
 
-        builder.Host.UseSerilog((context, configuration) =>
+        builder.Host.UseSerilog((context, services, configuration) =>
+        {
             configuration.ReadFrom.Configuration(context.Configuration)
-        );
+                .WriteTo.ApplicationInsights(
+                    services.GetRequiredService<TelemetryConfiguration>(),
+                    new Serilog.Sinks.ApplicationInsights.TelemetryConverters.TraceTelemetryConverter());
+        });
     }
 }

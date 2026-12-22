@@ -15,4 +15,5 @@ public class RestaurantDto
     public string? PostalCode { get; set; }
 
     public List<DishDto> Dishes { get; set; } = [];
+    public string? LogoUrl { get; set; }
 }

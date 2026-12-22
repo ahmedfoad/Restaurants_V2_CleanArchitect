@@ -11,6 +11,11 @@ internal class RestaurantSeeder(RestaurantsDbContext dbContext) : IRestaurantSee
 {
     public async Task Seed(CancellationToken cancellationToken = default)   
     {
+        if((await dbContext.Database.GetPendingMigrationsAsync()).Any())
+        {
+            await dbContext.Database.MigrateAsync(cancellationToken);
+        }
+
         if (!await dbContext.Database.CanConnectAsync(cancellationToken)) return;
 
         if (!await dbContext.Restaurants.AnyAsync(cancellationToken))

@@ -37,6 +37,10 @@ public class RestaurantAuthorizationService(ILogger<RestaurantAuthorizationServi
             return true;
         }
 
+        // Dev use only
+        if (restaurant.OwnerId is null)
+            return true;
+
         return false;
     }
 }
